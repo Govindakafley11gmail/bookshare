@@ -2,16 +2,13 @@
 "use client";
 
 import React, { useMemo, useState, useRef, useEffect } from "react";
-import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogTitle,
-  DialogFooter,
-} from "@/components/ui/dialog";
+
+
 import { Formik, Field, FieldProps, useFormikContext, getIn } from "formik";
 import * as Yup from "yup";
+import { Button } from "../components/ui/button";
+import { DialogFooter, DialogContent, DialogTitle, Dialog } from "../components/ui/dialog";
+import { Input } from "../components/ui/input";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 

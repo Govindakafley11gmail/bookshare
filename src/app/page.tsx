@@ -1,4 +1,4 @@
-import BooklyPage from "../helpercomponents";
+import BooklyPage from "./helpercomponents";
 
 export default function Home() {
   return (

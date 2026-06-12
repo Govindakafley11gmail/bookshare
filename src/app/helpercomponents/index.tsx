@@ -5,8 +5,8 @@ import Sidebar from "./sidebar";
 import Header from "./header";
 import TrendingBookCard from "./trending-book";
 import UserPosts from "./user-posts";
-import { MobileFooter } from "@/footer/mobile-view";
-import { ExporePage } from "@/app/ExplorePage/page";
+import { ExporePage } from "../ExplorePage/page";
+import { MobileFooter } from "../footer/mobile-view";
 // import ExplorePage from "./pages/ExplorePage";
 // import MessagesPage from "./pages/MessagesPage";
 // import SavedPage from "./pages/SavedPage";
@@ -48,7 +48,6 @@ export default function BooklyPage() {
           </div>
         )}
       </div>
-
       {/* Fixed to bottom of screen */}
       <MobileFooter activeNav={activeNav} setActiveNav={setActiveNav} />
     </div>

@@ -1,6 +1,7 @@
+import { Button } from "@/app/components/ui/button";
+import { cn } from "@/app/lib/utils";
 import { Home, Search, MessageCircle, User, Plus, Compass } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
+
 
 const NAV_ITEMS = [
   { label: "Feed", icon: Home },

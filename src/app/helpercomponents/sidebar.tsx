@@ -1,6 +1,7 @@
 // components/Sidebar.tsx
 "use client";
-import { navItems } from "@/global-data/home-data";
+
+import { navItems } from "../global-data/home-data";
 
 interface SidebarProps {
   activeNav: string;

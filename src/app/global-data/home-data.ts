@@ -1,4 +1,4 @@
-import type { Person, Post, TrendingBook } from "@/global-interface/book-interface";
+import type { Person, Post, TrendingBook } from "@/src/app/global-interface/book-interface";
 import { Home, Compass, MessageCircle, Bookmark, User, Settings } from "lucide-react";
 
 export const stories = [

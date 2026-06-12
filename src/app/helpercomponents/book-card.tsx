@@ -1,8 +1,9 @@
 import { Bookmark, BookOpen, Download, Eye } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
+
 
 import type { Book } from "../global-interface/book-interface";
+import { Badge } from "../components/ui/badge";
+import { Button } from "../components/ui/button";
 export function BookCard({ book }: { book: Book }) {
   return (
     <div className="border border-border rounded-xl p-4 mt-3 bg-[#F5F2FF]">

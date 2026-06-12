@@ -1,5 +1,5 @@
-import { trendingBooks } from "@/global-data/home-data";
 import { BookOpen, Flame } from "lucide-react";
+import { trendingBooks } from "../global-data/home-data";
 
 export default function TrendingBookCard() {
   return (

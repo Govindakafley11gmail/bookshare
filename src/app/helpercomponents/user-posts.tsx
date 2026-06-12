@@ -1,10 +1,12 @@
 "use client";
-import { initialPeople, initialPosts } from "@/global-data/home-data";
-import type { Person, Post } from "@/global-interface/book-interface";
+
 import { Bookmark, Heart, MessageSquare, Share2 } from "lucide-react";
 import { useState } from "react";
 import { BookCard } from "./book-card";
-import { Separator } from "@/components/ui/separator";
+import { initialPeople, initialPosts } from "../global-data/home-data";
+import { Person, Post } from "../global-interface/book-interface";
+import { Separator } from "../components/ui/separator";
+
 
 export default function UserPosts() {
   const [posts, setPosts] = useState<Post[]>(initialPosts);

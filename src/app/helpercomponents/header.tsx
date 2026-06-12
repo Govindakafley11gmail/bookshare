@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 import { Bell, MessageCircle, Upload, Search } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import { useState } from "react";
 import {
@@ -9,6 +8,7 @@ import {
   type FieldConfig,
 } from "@/app/custom-components/dialogbox";
 import * as Yup from "yup";
+import { Button } from "../components/ui/button";
 
 export const LeaveEncashmetFields: FieldConfig[] = [
   {
